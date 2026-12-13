@@ -71,8 +71,8 @@
 
     // Header state + contour meter
     if (topBar) {
-      topBar.classList.toggle('is-clear', y > 160 && y < metrics.pricingTop - 90);
-      topBar.classList.toggle('is-deep', y >= metrics.pricingTop - 90);
+      topBar.classList.toggle('is-clear', y > 160 && y < metrics.pricingTop - 50);
+      topBar.classList.toggle('is-deep', y >= metrics.pricingTop - 50);
     }
 
     if (contourLine) {
@@ -649,11 +649,11 @@
     ctx.stroke();
 
     // Main Editorial Title
-    ctx.font = '780 56px "Pliant", sans-serif';
+    ctx.font = '780 54px "Nata Sans", sans-serif';
     ctx.fillStyle = '#12282B';
     const nextY = wrapCanvasText(ctx, `${g.headlinePrefix}`, 72, 212, W - 144, 64, 2);
 
-    ctx.font = 'italic 480 42px "Pliant", sans-serif';
+    ctx.font = 'italic 400 44px "Arsenal", sans-serif';
     ctx.fillStyle = '#0F5E61';
     ctx.fillText(`${z.fullName} · ${t.label}`, 72, nextY + 12);
 
@@ -756,7 +756,7 @@
     ctx.fillStyle = '#0E2629';
     ctx.fill();
 
-    ctx.font = '700 26px "Pliant", sans-serif';
+    ctx.font = '740 26px "Nata Sans", sans-serif';
     ctx.fillStyle = '#F4FAF9';
     ctx.fillText('Полная связка и 6-мин видео дренажа в Telegram-боте', 110, footY + 52);
 
